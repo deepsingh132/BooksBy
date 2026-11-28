@@ -24,7 +24,12 @@ const PORT = process.env.PORT || 5000;
 
 app.use(
   cors({
-    origin: ["https://booksby.onrender.com", FRONTEND_URL, "http://localhost"],
+    origin: [
+      "https://booksby.onrender.com",
+      "https://booksby.mandeep.app",
+      FRONTEND_URL,
+      "http://localhost",
+    ],
   })
 );
 
