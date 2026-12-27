@@ -120,9 +120,9 @@ const Footer = () => {
       <Left>
         <Logo>BooksBy</Logo>
         <Desc>
-          There are many variations of passages of Lorem Ipsum available, but
-          the majority have suffered alteration in some form, by injected
-          humour, or randomised words which don’t look even slightly believable.
+          BooksBy helps students find the right books for their courses.
+          Search by institution, compare prices and order the edition your
+          syllabus actually needs.
         </Desc>
         <SocialContainer>
           <SocialIcon color="3B5999">
@@ -174,13 +174,13 @@ const Footer = () => {
       <Right>
         <Title>Contact</Title>
         <ContactItem>
-          <CustomRoomIcon /> 622 Dixie Path , South Tobinchester 98336
+          <CustomRoomIcon /> Bengaluru, India
         </ContactItem>
         <ContactItem>
-          <CustomPhoneIcon /> +1 234 56 78
-        </ContactItem>
-        <ContactItem>
-          <CustomMailIcon /> contact@deep.dev
+          <CustomMailIcon />{' '}
+          <a href="mailto:mandeeparora132@gmail.com" style={{ color: 'inherit' }}>
+            mandeeparora132@gmail.com
+          </a>
         </ContactItem>
         <Payment src="https://i.ibb.co/Qfvn4z6/payment.png" />
       </Right>
